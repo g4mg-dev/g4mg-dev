@@ -1,6 +1,6 @@
 
 <!-- ========================================== -->
-<!-- GABRIEL MENESES | DEVELOPER PORTFOLIO        -->
+<!-- G4MG-DEV | DEVELOPER PORTFOLIO              -->
 <!-- ========================================== -->
 
 <p align="center">
@@ -12,6 +12,7 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/IDENTITY-G4MG--DEV-0891B2?style=flat-square">
   <img src="https://img.shields.io/badge/STATUS-BUILDING-22D3EE?style=flat-square">
   <img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-818CF8?style=flat-square">
   <img src="https://img.shields.io/badge/LOCATION-CHILE-1E293B?style=flat-square">
@@ -40,52 +41,62 @@
 
 ---
 
+<!-- ==================== PROFILE ==================== -->
+
 ## 01 / Developer profile
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="60%" valign="top">
 
-### Building software with purpose.
+<h3>Building software with purpose.</h3>
 
-Soy **Gabriel Meneses**, desarrollador de software
+<p>
+Soy <b>Gabriel Meneses</b>, desarrollador de software
 en formación, orientado a la ingeniería informática
 y la inteligencia artificial aplicada.
+</p>
 
-Me interesa construir soluciones digitales que
-combinen funcionalidad, diseño, innovación y
-un impacto positivo en las personas.
+<p>
+Mi experiencia se basa en el desarrollo de proyectos
+reales, la experimentación tecnológica y el trabajo
+colaborativo.
+</p>
 
+<p>
 Actualmente participo en proyectos de desarrollo
 móvil, visión artificial, plataformas web y
 software multiplataforma.
+</p>
 
-Mi enfoque consiste en aprender mediante la
-experimentación, el desarrollo de proyectos reales
-y el trabajo colaborativo.
+<p>
+Busco construir soluciones digitales que combinen
+funcionalidad, innovación y un impacto positivo.
+</p>
 
 </td>
-<td width="35%" valign="top">
+<td width="40%" valign="top">
 
-### Developer status
+<h3>Developer status</h3>
 
-```yaml
+<pre>
 developer:
   name: Gabriel Meneses
+  username: g4mg-dev
   country: Chile
   studio: Porco Studios
-  field: Software Development
 
 focus:
+  - Software Engineering
   - Artificial Intelligence
+  - Computer Vision
   - Mobile Development
   - Automation
-  - Software Architecture
 
 status:
   learning: true
   building: true
-```
+</pre>
 
 </td>
 </tr>
@@ -99,6 +110,8 @@ status:
 
 ---
 
+<!-- ==================== PROJECTS ==================== -->
+
 ## 02 / Featured projects
 
 <table>
@@ -108,31 +121,38 @@ status:
 <img src="./assets/recicla_logo.png" width="125" alt="RECICLA+">
 
 </td>
-<td width="75%">
+<td width="75%" valign="top">
 
-### RECICLA+
+<h3>RECICLA+</h3>
 
-**Artificial Intelligence · Sustainability**
+<b>Artificial Intelligence · Sustainability</b>
 
+<p>
 Aplicación móvil que utiliza inteligencia artificial
 para reconocer residuos mediante la cámara y promover
 su correcta clasificación.
+</p>
 
-**Contribuciones:**
+<b>Mis contribuciones:</b>
 
-- Liderazgo y coordinación del equipo.
-- Desarrollo móvil y web.
-- Integración de modelos de clasificación.
-- Diseño y planificación de bases de datos.
-- Documentación y presentación del proyecto.
+<ul>
+  <li>Liderazgo y coordinación del proyecto.</li>
+  <li>Desarrollo móvil con Kotlin.</li>
+  <li>Integración de modelos de clasificación.</li>
+  <li>Desarrollo del sitio web.</li>
+  <li>Planificación de bases de datos.</li>
+  <li>Documentación y presentaciones técnicas.</li>
+</ul>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
+<img src="https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
 
+<p>
 <a href="https://reciclamasapp.cl">
   <img src="https://img.shields.io/badge/EXPLORE_PROJECT-82BC32?style=for-the-badge">
 </a>
+</p>
 
 </td>
 </tr>
@@ -142,30 +162,37 @@ su correcta clasificación.
 <img src="./assets/app_uta_logo.png" width="125" alt="APP-UTA">
 
 </td>
-<td width="75%">
+<td width="75%" valign="top">
 
-### APP-UTA
+<h3>APP-UTA</h3>
 
-**Multiplatform Development · Software Engineering**
+<b>Multiplatform Development · Software Engineering</b>
 
+<p>
 Proyecto de orientación universitaria desarrollado
 durante mi práctica profesional en la Universidad
 de Tarapacá.
+</p>
 
-**Contribuciones:**
+<b>Mis contribuciones:</b>
 
-- Desarrollo de interfaces multiplataforma.
-- Arquitectura modular con Flutter.
-- Navegación entre pantallas.
-- Componentes reutilizables.
-- Trabajo colaborativo mediante GitHub.
-- Pruebas y planificación técnica.
+<ul>
+  <li>Desarrollo de interfaces multiplataforma.</li>
+  <li>Arquitectura modular con Flutter.</li>
+  <li>Navegación entre pantallas.</li>
+  <li>Componentes reutilizables.</li>
+  <li>Control de versiones colaborativo.</li>
+  <li>Pruebas en Android y Web.</li>
+  <li>Planificación y documentación técnica.</li>
+</ul>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 
+<p>
 <img src="https://img.shields.io/badge/PRIVATE_PROJECT-IN_DEVELOPMENT-0B2A55?style=for-the-badge">
+</p>
 
 </td>
 </tr>
@@ -175,23 +202,27 @@ de Tarapacá.
 <img src="./assets/porco_logo.png" width="125" alt="Porco Studios">
 
 </td>
-<td width="75%">
+<td width="75%" valign="top">
 
-### PORCO STUDIOS
+<h3>PORCO STUDIOS</h3>
 
-**Independent Software Studio**
+<b>Independent Software Studio</b>
 
+<p>
 Equipo independiente de desarrollo de software
 orientado a la innovación, inteligencia artificial
 y creación de soluciones digitales.
+</p>
 
-**Áreas de participación:**
+<b>Áreas de participación:</b>
 
-- Desarrollo de software.
-- Investigación tecnológica.
-- Coordinación de proyectos.
-- Inteligencia artificial.
-- Gestión técnica y colaboración.
+<ul>
+  <li>Desarrollo de software.</li>
+  <li>Investigación tecnológica.</li>
+  <li>Coordinación de proyectos.</li>
+  <li>Inteligencia artificial.</li>
+  <li>Gestión técnica y colaboración.</li>
+</ul>
 
 <a href="https://github.com/Porco-Studios">
   <img src="https://img.shields.io/badge/EXPLORE_STUDIO-F5B8D3?style=for-the-badge&logo=github&logoColor=black">
@@ -203,14 +234,16 @@ y creación de soluciones digitales.
 
 ---
 
+<!-- ==================== TECH STACK ==================== -->
+
 ## 03 / Technology stack
 
 <p align="center">
-  <b>Languages & Frameworks</b>
+  <b>Programming Languages & Frameworks</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,dart,kotlin,java,js,html,css,flutter&theme=dark&perline=8" alt="Programming languages and frameworks">
+  <img src="https://skillicons.dev/icons?i=python,dart,kotlin,java,js,html,css,flutter&theme=dark&perline=8" alt="Languages and frameworks">
 </p>
 
 <p align="center">
@@ -235,48 +268,56 @@ y creación de soluciones digitales.
 <tr>
 <td width="50%" valign="top">
 
-**SOFTWARE DEVELOPMENT**
+<h3>Software Development</h3>
 
-- Programación orientada a objetos.
-- Desarrollo modular.
-- Componentes reutilizables.
-- Interfaces de usuario.
-- Depuración y pruebas.
+<ul>
+  <li>Programación orientada a objetos.</li>
+  <li>Desarrollo modular.</li>
+  <li>Componentes reutilizables.</li>
+  <li>Interfaces de usuario.</li>
+  <li>Depuración y pruebas.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-**ARTIFICIAL INTELLIGENCE**
+<h3>Artificial Intelligence</h3>
 
-- Clasificación de imágenes.
-- Integración de modelos.
-- TensorFlow Lite.
-- Teachable Machine.
-- Exploración de visión artificial.
+<ul>
+  <li>Clasificación de imágenes.</li>
+  <li>Integración de modelos de IA.</li>
+  <li>TensorFlow Lite.</li>
+  <li>Teachable Machine.</li>
+  <li>Exploración de visión artificial.</li>
+</ul>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**WEB & DATABASES**
+<h3>Web & Databases</h3>
 
-- HTML, CSS y JavaScript.
-- Diseño de interfaces web.
-- SQL y MySQL.
-- Modelado de información.
-- Fundamentos de almacenamiento local.
+<ul>
+  <li>HTML, CSS y JavaScript.</li>
+  <li>Diseño de interfaces web.</li>
+  <li>SQL y MySQL.</li>
+  <li>Modelado de información.</li>
+  <li>Fundamentos de almacenamiento local.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-**COLLABORATIVE DEVELOPMENT**
+<h3>Collaborative Development</h3>
 
-- Git y GitHub.
-- Gestión de ramas.
-- Pull Requests.
-- Revisión de código.
-- Planificación técnica.
+<ul>
+  <li>Git y GitHub.</li>
+  <li>Gestión de ramas.</li>
+  <li>Commits y Pull Requests.</li>
+  <li>Revisión de código.</li>
+  <li>Planificación técnica.</li>
+</ul>
 
 </td>
 </tr>
@@ -284,12 +325,14 @@ y creación de soluciones digitales.
 
 ---
 
+<!-- ==================== EXPERIENCE ==================== -->
+
 ## 04 / Experience
 
 ### Universidad de Tarapacá
 
-<img src="https://img.shields.io/badge/PROFESSIONAL_INTERNSHIP-0891B2?style=for-the-badge">
-<img src="https://img.shields.io/badge/2026-PRESENT-1E293B?style=for-the-badge">
+![Internship](https://img.shields.io/badge/PROFESSIONAL_INTERNSHIP-0891B2?style=for-the-badge)
+![Date](https://img.shields.io/badge/2026-PRESENT-1E293B?style=for-the-badge)
 
 **Software Development Intern**
 
@@ -302,18 +345,18 @@ versiones colaborativo.
 
 ### Porco Studios
 
-<img src="https://img.shields.io/badge/INDEPENDENT_STUDIO-F5B8D3?style=for-the-badge">
-<img src="https://img.shields.io/badge/2026-PRESENT-1E293B?style=for-the-badge">
+![Studio](https://img.shields.io/badge/INDEPENDENT_STUDIO-F5B8D3?style=for-the-badge)
+![Date](https://img.shields.io/badge/2026-PRESENT-1E293B?style=for-the-badge)
 
 **Software Development & Project Coordination**
 
-Participación en el desarrollo de proyectos
-tecnológicos, investigación de nuevas herramientas,
+Participación en proyectos tecnológicos,
+investigación de nuevas herramientas,
 inteligencia artificial y gestión colaborativa.
 
 ### RECICLA+
 
-<img src="https://img.shields.io/badge/TECHNOLOGICAL_INNOVATION-82BC32?style=for-the-badge">
+![Innovation](https://img.shields.io/badge/TECHNOLOGICAL_INNOVATION-82BC32?style=for-the-badge)
 
 **Project Development & AI**
 
@@ -323,6 +366,8 @@ y herramientas de gestión de información.
 
 ---
 
+<!-- ==================== CREDENTIALS ==================== -->
+
 ## 05 / Credentials
 
 <table>
@@ -331,26 +376,30 @@ y herramientas de gestión de información.
 
 <img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
 
-### AI Literacy
+<h3>AI Literacy</h3>
 
-Artificial Intelligence Fundamentals
+<p>Artificial Intelligence Fundamentals</p>
 
 <img src="https://img.shields.io/badge/COMPLETED-15803D?style=flat-square">
 
-[View credentials](https://www.credly.com/users/gabriel-meneses.8b1951f5/badges/credly)
+<p>
+<a href="https://www.credly.com/users/gabriel-meneses.8b1951f5/badges/credly">
+  View credentials
+</a>
+</p>
 
 </td>
 <td width="50%" align="center">
 
 <img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&logo=cisco&logoColor=white">
 
-### Python Essentials 1
+<h3>Python Essentials 1</h3>
 
-Programming Fundamentals
+<p>Programming Fundamentals</p>
 
 <img src="https://img.shields.io/badge/COMPLETED-15803D?style=flat-square">
 
-Cisco Networking Academy
+<p>Cisco Networking Academy</p>
 
 </td>
 </tr>
@@ -362,9 +411,11 @@ Cisco Networking Academy
 |:---|:---|
 | Ingeniería en Informática — INACAP | Próximo ingreso |
 | Formación técnica en Programación | Formación cursada |
-| Práctica profesional — Software Development | En curso |
+| Práctica profesional — Desarrollo de software | En curso |
 
 ---
+
+<!-- ==================== ROADMAP ==================== -->
 
 ## 06 / Roadmap
 
@@ -374,43 +425,47 @@ Cisco Networking Academy
 <tr>
 <td width="33%" valign="top">
 
-### NOW
+<h3>NOW</h3>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart)
+<img src="https://img.shields.io/badge/BUILDING-0891B2?style=flat-square">
 
-- Desarrollo multiplataforma.
-- Arquitectura de software.
-- Visión artificial.
-- Trabajo colaborativo.
-
-</td>
-<td width="33%" valign="top">
-
-### NEXT
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
-
-- Automatizaciones.
-- Desarrollo backend.
-- APIs.
-- Agentes de inteligencia artificial.
-- Roboflow.
+<ul>
+  <li>Flutter y Dart.</li>
+  <li>Desarrollo multiplataforma.</li>
+  <li>Arquitectura de software.</li>
+  <li>Visión artificial.</li>
+  <li>Trabajo colaborativo.</li>
+</ul>
 
 </td>
 <td width="33%" valign="top">
 
-### FUTURE
+<h3>NEXT</h3>
 
-![AI](https://img.shields.io/badge/Applied_AI-7C3AED?style=flat-square)
-![Engineering](https://img.shields.io/badge/Engineering-0891B2?style=flat-square)
+<img src="https://img.shields.io/badge/EXPLORING-4F46E5?style=flat-square">
 
-- Ingeniería informática.
-- Arquitecturas escalables.
-- Especialización en IA.
-- Estudios de posgrado.
-- Desarrollo de soluciones propias.
+<ul>
+  <li>Automatización con Python.</li>
+  <li>Desarrollo backend.</li>
+  <li>FastAPI y APIs REST.</li>
+  <li>Agentes de IA.</li>
+  <li>Roboflow.</li>
+</ul>
+
+</td>
+<td width="33%" valign="top">
+
+<h3>FUTURE</h3>
+
+<img src="https://img.shields.io/badge/EVOLVING-7C3AED?style=flat-square">
+
+<ul>
+  <li>Ingeniería informática.</li>
+  <li>Arquitecturas escalables.</li>
+  <li>Inteligencia artificial aplicada.</li>
+  <li>Estudios de posgrado.</li>
+  <li>Desarrollo de soluciones propias.</li>
+</ul>
 
 </td>
 </tr>
@@ -418,14 +473,16 @@ Cisco Networking Academy
 
 ---
 
+<!-- ==================== ACTIVITY ==================== -->
+
 ## 07 / GitHub activity
 
 <p align="center">
-  <img width="85%" src="https://streak-stats.demolab.com/?user=g4mg-dumb&theme=tokyonight&hide_border=true" alt="GitHub activity">
+  <img width="85%" src="https://streak-stats.demolab.com/?user=g4mg-dev&theme=tokyonight&hide_border=true" alt="GitHub activity">
 </p>
 
 <p align="center">
-  <a href="https://github.com/g4mg-dumb#contribution-activity">
+  <a href="https://github.com/g4mg-dev#contribution-activity">
     <img src="https://img.shields.io/badge/EXPLORE_MY_ACTIVITY-0891B2?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
@@ -437,11 +494,13 @@ Cisco Networking Academy
 
 ---
 
+<!-- ==================== CONNECT ==================== -->
+
 ## 08 / Connect
 
 <p align="center">
-  <a href="https://github.com/g4mg-dumb">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
+  <a href="https://github.com/g4mg-dev">
+    <img src="https://img.shields.io/badge/G4MG--DEV-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="https://www.credly.com/users/gabriel-meneses.8b1951f5/badges/credly">
     <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white">
@@ -456,12 +515,14 @@ Cisco Networking Academy
 
 ---
 
+<!-- ==================== FOOTER ==================== -->
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1200&color=818CF8&center=true&vCenter=true&width=500&lines=Learn.+Build.+Improve.;One+idea+at+a+time." alt="Developer mindset">
 </p>
 
 <p align="center">
-  <b>GABRIEL MENESES</b>
+  <b>GABRIEL MENESES | G4MG-DEV</b>
   <br>
   Software Development · Artificial Intelligence · Innovation
 </p>
